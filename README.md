@@ -18,20 +18,20 @@ Construímos uma CNN **do zero** (sem Transfer Learning) com a seguinte estrutur
 - Camada Densa oculta: 256 neurônios (ReLU) + Dropout (0.5)
 - Camada de saída: 10 neurônios (Softmax)
 
-## Setup
+## Como Executar
 
-Este projeto foi desenvolvido para execução no **Google Colab**. Para utilizá-lo:
+### Google Colab (recomendado)
 
 1. Acesse [Google Colab](https://colab.research.google.com/)
 2. Faça upload do arquivo `fashion_mnist_cnn.ipynb`
-3. Execute todas as células sequencialmente
+3. Menu **Runtime** → **Run all**
+4. As células de código e texto serão executadas sequencialmente
 
-### Dependências Locais (Opcional)
-
-Caso queira executar localmente com Conda:
+### Execução Local (opcional)
 
 ```bash
 conda env create -f environment.yml
+conda activate cnn-clothing
 ```
 
 ## Dataset
